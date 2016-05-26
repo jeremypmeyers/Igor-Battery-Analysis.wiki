@@ -1,0 +1,1 @@
+In analyzing lithium-ion data, we might have some of the same type of experiments as we have in lead-acid, but, so far, we are still evaluating lab-scale batteries and half cells instead of production batteries. As a result, we are typically not analyzing performance relative to a well-established <need more here>
