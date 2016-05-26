@@ -1,0 +1,3 @@
+Because we partner with customers and testing facilities around the world, we have to manage data from a variety of formats. We are most accustomed to receiving data in the form of Excel workbooks (.XLS), or comma-separated value text files (.CSV). Each battery tester, though, records data slightly differently.
+
+For the most common formats (Arbin and Bitrode, for instance), we understand the form that data will take, and we can automate the import of the data with very little prompting of the user. Other formats, however, will require the user to provide some information about the format provided.
