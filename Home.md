@@ -4,7 +4,7 @@ This is the central location for information about the procedures used to import
 
 To ensure that we standardize our data analysis across all customers and testing facilities, we standardize the following aspects.
 
-1. How data is imported
+1. [How data is imported](https://github.com/jeremypmeyers/Igor-Battery-Analysis/wiki/Data-import-to-Igor)
 2. [How data is stored](https://github.com/jeremypmeyers/Igor-Battery-Analysis/wiki/Data-architecture)
 3. How data is analyzed
 4. How data is reported
