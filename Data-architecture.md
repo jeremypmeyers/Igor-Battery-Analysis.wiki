@@ -1,0 +1,1 @@
+Each experiment that we evaluate should have multiple types of batteries. At a minimum, we compare a control battery with no MR added to it, and a battery with some loading of MR.
