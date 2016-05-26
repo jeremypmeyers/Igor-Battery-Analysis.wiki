@@ -1,0 +1,1 @@
+Each test will require some unique analysis, but there are broad categories of tests that should require some standard analysis that can be applied across test specifications.
