@@ -6,7 +6,7 @@ To ensure that we standardize our data analysis across all customers and testing
 
 1. [How data is imported](https://github.com/jeremypmeyers/Igor-Battery-Analysis/wiki/Data-import-to-Igor)
 2. [How data is stored](https://github.com/jeremypmeyers/Igor-Battery-Analysis/wiki/Data-architecture)
-3. How data is analyzed
+3. How data is analyzed [Lead-acid](https://github.com/jeremypmeyers/Igor-Battery-Analysis/wiki/Data-analysis-for-lead-acid) [Lithium](https://github.com/jeremypmeyers/Igor-Battery-Analysis/wiki/Data-analysis-for-lithium)
 4. How data is reported
 5. How test results are summarized and analyzed across experiments to drive product development.
 
